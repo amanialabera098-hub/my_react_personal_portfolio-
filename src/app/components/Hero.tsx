@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 
-import profileImage from "../../assets/aman.jpg";
+import profileImage from "../../assets/aman (2).jpg";
 export function Hero() {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
